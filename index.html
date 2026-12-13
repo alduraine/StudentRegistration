@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Subject Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>EduRegister</h2>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#registered">My Subjects</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section id="dashboard">
+            <h1>Student Subject Registration</h1>
+            <p>Manage your subjects and schedules.</p>
+        </section>
+
+        <section class="student-box">
+            <h3>Student Information</h3>
+            <input type="text" id="studentName"
+                placeholder="Enter your full name">
+            <button id="saveNameBtn">Save Name</button>
+        </section>
+
+        <section class="stats">
+            <div class="card">
+                <p>Available Subjects</p>
+                <h2 id="availableCount">0</h2>
+            </div>
+            <div class="card">
+                <p>Registered Subjects</p>
+                <h2 id="registeredCount">0</h2>
+            </div>
+            <div class="card">
+                <p>Total Units</p>
+                <h2 id="totalUnits">0</h2>
+            </div>
+        </section>
+
+        <section id="subjects">
+            <h2>Available Subjects</h2>
+            <div id="subjectList" class="subject-grid"></div>
+        </section>
+
+        <section id="registered">
+            <h2>My Registered Subjects</h2>
+            <div id="registeredList"></div>
+        </section>
+
+        <p id="message"></p>
+
+    </main>
+
+    <footer>
+        Student Subject Registration System
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

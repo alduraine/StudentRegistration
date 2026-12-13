@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: white;
+}
+
+header {
+    background: #151f32;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #283750;
+}
+
+header h2 {
+    color: #60a5fa;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+section p {
+    color: #94a3b8;
+}
+
+.student-box,
+.card {
+    background: #151f32;
+    border: 1px solid #283750;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+input {
+    background: #0b1120;
+    color: white;
+    border: 1px solid #334155;
+    padding: 12px;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card h2 {
+    color: #60a5fa;
+    margin-top: 10px;
+}
+
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.subject-card,
+.registered-item {
+    background: #151f32;
+    border: 1px solid #283750;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.subject-card h3,
+.registered-item h3 {
+    margin-bottom: 12px;
+}
+
+.subject-card p,
+.registered-item p {
+    margin-bottom: 10px;
+}
+
+.subject-card button {
+    margin-top: 10px;
+}
+
+.drop-btn {
+    background: #dc2626;
+}
+
+#message {
+    color: #60a5fa;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    border-top: 1px solid #283750;
+}
+
+@media (max-width: 700px) {
+    .container {
+        width: 90%;
+    }
+
+    .stats,
+    .subject-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
